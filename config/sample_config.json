@@ -1,0 +1,17 @@
+{
+  "environment_name": "cloud-guard-lab",
+  "public_ports_open": [
+    22,
+    80,
+    443,
+    3389,
+    5432
+  ],
+  "admin_mfa_enabled": false,
+  "encryption_at_rest": false,
+  "backup_enabled": true,
+  "backup_frequency_hours": 48,
+  "failed_logins_last_24h": 145,
+  "idle_resources_cost_usd": 120.50,
+  "monthly_cloud_spend_usd": 850.00
+}
